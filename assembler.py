@@ -93,7 +93,7 @@ def run_assembler(input_file):
         for b in binary_out:
             out_f.write(b + "\n")
 
-    # Extra feature for K = 27 (27 mod 3 = 0):
+    # Extra feature for K = 80 (80 mod 3 = 0):
     # Save all labels and variables with their addresses in symbols.txt
     symbols_path = os.path.join(os.path.dirname(os.path.abspath(input_file)), "symbols.txt")
     with open(symbols_path, "w") as s_f:
