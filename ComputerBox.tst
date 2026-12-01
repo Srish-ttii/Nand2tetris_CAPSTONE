@@ -1,5 +1,5 @@
 // Capstone Full-System Test: Runs Box.hack directly on Computer.hdl
-// Student: Prachi Manwal (Roll No: 2501730365, K = 65)
+// Student: Srishti Soni (Roll No: 2501730380, K = 80)
 
 load Computer.hdl,
 ROM32K load Box.hack,
