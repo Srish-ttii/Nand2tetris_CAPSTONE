@@ -1,7 +1,7 @@
 // Box.asm
-// For K = 27:
-// Starts at Row 27 (SCREEN + 32*27 = 16384 + 864 = 17248)
-// Height = 20 rows, Width = 16 * ((27 mod 4) + 1) = 64 pixels (4 words per row)
+// For K = 80:
+// Starts at Row 80 (SCREEN + 32*80 = 18976)
+// Height = 20 rows, Width = 16 * ((80 mod 4) + 1) = 64 pixels (4 words per row)
 
 (CHECK_KEY)
     @KBD
